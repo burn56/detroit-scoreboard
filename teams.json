@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T21:59:18.603210+00:00",
+  "generated": "2026-12-15T05:19:55.993467+00:00",
   "source": "ESPN Core API",
   "leagues": {
     "MLB": [
@@ -2407,7 +2407,7 @@
         "name": "Kentucky Christian Knights",
         "abbr": "KYCH",
         "id": "3077",
-        "logo": ""
+        "logo": "https://a.espncdn.com/guid/5dd8d441-ee03-d21f-09dd-f72518f7e136/logos/default.png"
       },
       {
         "name": "Kentucky State Thorobreds",
@@ -3733,7 +3733,7 @@
         "name": "Reinhardt Eagles",
         "abbr": "REI",
         "id": "2890",
-        "logo": ""
+        "logo": "https://a.espncdn.com/guid/0f713f96-2156-0a66-f7a0-e162e9be8216/logos/default.png"
       },
       {
         "name": "Rensselaer Engineers",
@@ -4759,7 +4759,7 @@
         "name": "Virginia Lynchburg Dragons",
         "abbr": "UVAL",
         "id": "2355",
-        "logo": ""
+        "logo": "https://a.espncdn.com/guid/dc48a172-86b5-806d-0fea-c23cb138123a/logos/default.png"
       },
       {
         "name": "Virginia State Trojans",
